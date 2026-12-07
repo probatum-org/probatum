@@ -11,7 +11,7 @@
 # alpine 3.24 is supported until 2028-06-01. Check before bumping:
 #   curl -sL -H 'Accept: application/json' https://endoflife.date/api/v1/products/alpine-linux
 # (3.20 went EOL on 2026-04-01 and shipped here for four months past it.)
-FROM alpine:3.24
+FROM alpine:3.25
 COPY target/x86_64-unknown-linux-musl/release/probatum /usr/local/bin/probatum
 WORKDIR /work
 ENTRYPOINT ["probatum"]
